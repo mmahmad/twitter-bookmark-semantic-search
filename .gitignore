@@ -1,0 +1,36 @@
+# Tweets data (private)
+all_tweets*.md
+*.md
+!README.md
+
+# Generated index files
+tweets.index
+tweets_data.pkl
+
+# API keys and secrets
+.env
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
